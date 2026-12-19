@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vulcanizare Mobilă Sibiu | Str. Daniel Renard | Program 09:00 - 20:00</title>
+  <meta name="description" content="Vulcanizare mobilă Sibiu (Str. Daniel Renard) – intervenții exclusiv în municipiul Sibiu, zilnic între 09:00 și 20:00. Schimb anvelope la domiciliu, echilibrat roți și reparații pană pe loc. Telefon: 0755 785 910.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #dc2626;
+      --red-dark: #b91c1c;
+      --dark: #111827;
+      --darker: #090d16;
+      --gray-bg: #f4f5f7;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --whatsapp: #16a34a;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.65;
+      padding-bottom: 68px;
+    }
+
+    h1, h2, h3, h4, .logo {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--darker);
+      color: #d1d5db;
+      font-size: 0.85rem;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .top-bar a {
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .top-bar a:hover {
+      color: var(--red);
+    }
+
+    /* Header */
+    header {
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.07);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 900;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .logo-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .nav-menu {
+      display: none;
+      list-style: none;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: color 0.2s;
+    }
+
+    .nav-menu a:hover {
+      color: var(--red);
+    }
+
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 280px;
+      background: #ffffff;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+      border-top: 3px solid var(--red);
+      border-radius: 0 0 8px 8px;
+      padding: 10px 0;
+      list-style: none;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+    }
+
+    .dropdown-menu a {
+      display: block;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .dropdown-menu a:hover {
+      background: var(--gray-bg);
+      color: var(--red);
+    }
+
+    .header-phone {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      background: var(--red);
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background 0.2s;
+    }
+
+    .header-phone:hover {
+      background: var(--red-dark);
+    }
+
+    .burger {
+      background: none;
+      border: none;
+      color: var(--dark);
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    @media (min-width: 920px) {
+      .nav-menu { display: flex; }
+      .header-phone { display: inline-flex; }
+      .burger { display: none; }
+    }
+
+    .mobile-nav {
+      display: none;
+      background: var(--dark);
+      padding: 16px 20px;
+    }
+
+    .mobile-nav.open {
+      display: block;
+    }
+
+    .mobile-nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-weight: 600;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, rgba(17, 24, 39, 0.88), rgba(9, 13, 22, 0.93)),
+        url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: #ffffff;
+      padding: 65px 0 80px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .hero { padding: 85px 0 95px; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; }
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      color: #fca5a5;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: 2.15rem;
+      font-weight: 900;
+      line-height: 1.18;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .hero h1 { font-size: 3rem; }
+    }
+
+    .hero h1 span {
+      color: var(--red);
+    }
+
+    .hero p {
+      color: #e5e7eb;
+      font-size: 1.06rem;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .btn-red {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .btn-red:hover {
+      background: var(--red-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-outline-white:hover {
+      background: #fff;
+      color: var(--dark);
+    }
+
+    .btn-wa {
+      background: var(--whatsapp);
+      color: #fff;
+    }
+
+    .btn-wa:hover {
+      background: #15803d;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.9rem;
+      color: #d1d5db;
+    }
+
+    .hero-pills span {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    .hero-photo-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-photo-card img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .hero-photo-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(9, 13, 22, 0.95));
+      padding: 28px 20px 18px;
+    }
+
+    .hero-photo-overlay strong {
+      display: block;
+      font-size: 1.05rem;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .hero-photo-overlay small {
+      color: #fca5a5;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    .bg-gray {
+      background: var(--gray-bg);
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 46px;
+    }
+
+    .section-sub {
+      color: var(--red);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    /* Galerie */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .photo-box {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      cursor: pointer;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s;
+      display: block;
+    }
+
+    .photo-box:hover img {
+      transform: scale(1.05);
+    }
+
+    .photo-label {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(transparent, rgba(17, 24, 39, 0.92));
+      color: #fff;
+      padding: 28px 14px 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .highlight-strip {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 10px;
+      padding: 28px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      border-left: 6px solid var(--red);
+    }
+
+    .highlight-strip h3 {
+      font-size: 1.35rem;
+      margin-bottom: 4px;
+    }
+
+    .highlight-strip p {
+      color: #d1d5db;
+      font-size: 0.96rem;
+    }
+
+    /* Despre Noi */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid { grid-template-columns: 0.95fr 1.05fr; }
+    }
+
+    .about-photo {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.14);
+    }
+
+    .about-photo img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .about-features {
+      display: grid;
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .about-feat-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--gray-bg);
+      padding: 14px 16px;
+      border-radius: 8px;
+      border-left: 4px solid var(--red);
+    }
+
+    .about-feat-item strong {
+      display: block;
+      color: var(--dark);
+      font-size: 1rem;
+    }
+
+    .about-feat-item span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .quote-banner {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 34px 20px;
+    }
+
+    .quote-banner h3 {
+      font-size: 1.55rem;
+      font-weight: 800;
+    }
+
+    /* Serviciile Noastre */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 26px;
+    }
+
+    .service-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+      transition: transform 0.25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .service-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .service-content h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--dark);
+    }
+
+    .service-content p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+
+    .services-note {
+      margin-top: 34px;
+      text-align: center;
+      font-weight: 600;
+      color: var(--dark);
+      background: #fff;
+      padding: 18px 24px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    /* De ce sa ne alegi */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .why-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--red);
+      border-radius: 8px;
+      padding: 24px 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    .why-box h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--dark);
+      margin-bottom: 6px;
+    }
+
+    .why-box p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Contact & Formular */
+    .contact-section {
+      background: var(--dark);
+      color: #fff;
+    }
+
+    .contact-section .section-title h2 { color: #fff; }
+    .contact-section .section-title p { color: #d1d5db; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 850px) {
+      .contact-grid { grid-template-columns: 1fr 1.1fr; }
+    }
+
+    .contact-card {
+      background: #1f2937;
+      border-radius: 10px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .c-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .c-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(220, 38, 38, 0.2);
+      color: #f87171;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .c-row small {
+      display: block;
+      color: #9ca3af;
+      font-size: 0.85rem;
+    }
+
+    .c-row a, .c-row strong {
+      color: #fff;
+      font-size: 1.1rem;
+      text-decoration: none;
+    }
+
+    .c-row a:hover { color: #f87171; }
+
+    .form-card {
+      background: #fff;
+      color: var(--text);
+      border-radius: 10px;
+      padding: 32px;
+    }
+
+    .form-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 6px;
+    }
+
+    .form-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+
+    .f-group {
+      margin-bottom: 15px;
+    }
+
+    .f-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 5px;
+    }
+
+    .f-group input, .f-group select, .f-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+    }
+
+    .f-group input:focus, .f-group select:focus, .f-group textarea:focus {
+      border-color: var(--red);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--darker);
+      color: #9ca3af;
+      padding: 55px 0 28px;
+      font-size: 0.92rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    footer h4 {
+      color: #fff;
+      font-size: 1.05rem;
+      margin-bottom: 14px;
+    }
+
+    footer a {
+      display: block;
+      color: #9ca3af;
+      text-decoration: none;
+      margin-bottom: 8px;
+    }
+
+    footer a:hover { color: #fff; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 22px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.92);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 95%;
+      max-height: 88vh;
+      border-radius: 8px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 26px;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 2.2rem;
+      cursor: pointer;
+    }
+
+    /* Bara fixă pe mobil */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--dark);
+      padding: 10px 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      z-index: 999;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .mobile-bar a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      border-radius: 6px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .m-call { background: var(--red); }
+    .m-wa { background: var(--whatsapp); }
+
+    @media (min-width: 768px) {
+      .mobile-bar { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div><strong>Str. Daniel Renard</strong> • Program: <strong>09:00 – 20:00</strong> • Intervenții doar în Sibiu</div>
+      <div>Sună acum: <a href="tel:+40755785910">0755 785 910</a></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">
+        <span class="logo-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="22"/></svg>
+        </span>
+        Vulcanizare Mobilă Sibiu
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#">Acasă</a></li>
+        <li><a href="#despre">Despre noi</a></li>
+        <li class="dropdown">
+          <a href="#servicii">Servicii &#9662;</a>
+          <ul class="dropdown-menu">
+            <li><a href="#servicii">Vulcanizare Mobilă Sibiu</a></li>
+            <li><a href="#servicii">Schimbare Anvelope la Domiciliu</a></li>
+            <li><a href="#servicii">Echilibrare Roți Sibiu</a></li>
+            <li><a href="#servicii">Asistență Rutieră Roți Sibiu</a></li>
+          </ul>
+        </li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="tel:+40755785910" class="header-phone">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0755 785 910
+      </a>
+
+      <button class="burger" id="burgerBtn" aria-label="Meniu">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#" onclick="closeMob()">Acasă</a>
+      <a href="#despre" onclick="closeMob()">Despre noi</a>
+      <a href="#servicii" onclick="closeMob()">Servicii</a>
+      <a href="#galerie" onclick="closeMob()">Galerie</a>
+      <a href="#contact" onclick="closeMob()">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-kicker">Bun venit la VULCANIZARE MOBILĂ SIBIU</span>
+        <h1>Siguranță și Confort pe Drum – <span>Direct la Mașina Ta</span></h1>
+        <p>
+          Bine ai venit la Vulcanizare Mobilă Sibiu, soluția modernă atunci când ai probleme cu anvelopele. Intervenim <strong>exclusiv în municipiul Sibiu</strong>, între orele <strong>09:00 și 20:00</strong> — fie că ești acasă, la birou sau pe marginea drumului.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#servicii" class="btn btn-red">Serviciile Noastre</a>
+          <a href="tel:+40755785910" class="btn btn-outline-white">Sună: 0755 785 910</a>
+        </div>
+
+        <div class="hero-pills">
+          <span>Str. Daniel Renard</span>
+          <span>Program: 09:00 – 20:00</span>
+          <span>Doar în Sibiu</span>
+        </div>
+      </div>
+
+      <div class="hero-photo-card">
+        <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1000&q=80" alt="Vulcanizare Mobilă Sibiu - schimb roți la locația clientului">
+        <div class="hero-photo-overlay">
+          <strong>Intervenții rapide la locația ta în Sibiu</strong>
+          <small>Str. Daniel Renard • Program 09:00 – 20:00</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galerie + Strip Highlight -->
+  <section id="galerie" class="bg-gray">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-sub">Atelierul Nostru pe Roți</span>
+        <h2>Servicii Complete de Schimb și Reparații Anvelope la Locația Ta</h2>
+        <p>Intervenim cu echipament complet direct în parcarea sau curtea ta din Sibiu. Apasă pe orice poză pentru mărire.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <div class="photo-box" onclick="openLb(this)">
+          <img src="https://images.unsplash.com/photo-1593699199342-59b40e08f0ac?auto=format&fit=crop&w=1000&q=80" alt="Montaj și verificare anvelope Sibiu">
+          <div class="photo-label">Schimb anvelope la domiciliul clientului</div>
+        </div>
+
+        <div class="photo-box" onclick="openLb(this)">
+          <img src="https://images.pexels.com/photos/4116231/pexels-photo-4116231.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Reparație pană roată pe loc">
+          <div class="photo-label">Reparații pană rapide pe loc</div>
+        </div>
+
+        <div class="photo-box" onclick="openLb(this)">
+          <img src="https://images.unsplash.com/photo-1599256872237-5dcc0fbe9668?auto=format&fit=crop&w=1000&q=80" alt="Echilibrare și strângere roți">
+          <div class="photo-label">Echilibrare roți profesională</div>
+        </div>
+
+        <div class="photo-box" onclick="openLb(this)">
+          <img src="https://images.pexels.com/photos/4482031/pexels-photo-4482031.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Scule și echipamente profesionale">
+          <div class="photo-label">Echipament complet pentru orice mașină</div>
+        </div>
+      </div>
+
+      <div class="highlight-strip">
+        <div>
+          <h3>Echipă & Dotări Profesionale în Sibiu</h3>
+          <p>Locație: Str. Daniel Renard. Lucrăm exclusiv în orașul Sibiu, zilnic între 09:00 și 20:00.</p>
+        </div>
+        <a href="tel:+40755785910" class="btn btn-red">Sună: 0755 785 910</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Despre Noi -->
+  <section id="despre">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=1200&q=80" alt="Service mobil anvelope Sibiu">
+      </div>
+
+      <div>
+        <span class="section-sub">Despre noi</span>
+        <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 14px; color: var(--dark);">
+          Vulcanizare Mobilă Sibiu
+        </h2>
+        <p style="color: var(--muted); margin-bottom: 14px;">
+          La <strong>VULCANIZARE MOBILĂ SIBIU</strong> (Str. Daniel Renard), scopul nostru principal este să le oferim șoferilor din Sibiu siguranță și confort atunci când apar situații neprevăzute legate de anvelope. Înțelegem cât de stresant poate fi un incident pe drum, de aceea am dezvoltat un serviciu modern și eficient, gândit special pentru liniștea ta.
+        </p>
+        <p style="color: var(--muted);">
+          Autoutilitara noastră, complet echipată cu aparat de dejantat și echilibrat profesional, compresor de mare capacitate și generator propriu, ne permite să intervenim rapid direct la locația ta — <strong>exclusiv în municipiul Sibiu</strong>, în intervalul <strong>09:00 – 20:00</strong>.
+        </p>
+
+        <div class="about-features">
+          <div class="about-feat-item">
+            <div>
+              <strong>Reparații rapide pentru pene</strong>
+              <span>Soluții imediate pentru anvelope sparte, oriunde în Sibiu.</span>
+            </div>
+          </div>
+          <div class="about-feat-item">
+            <div>
+              <strong>Program zilnic: 09:00 – 20:00</strong>
+              <span>Suntem la un apel distanță în orice cartier din Sibiu.</span>
+            </div>
+          </div>
+          <div class="about-feat-item">
+            <div>
+              <strong>Reparații sigure și de încredere</strong>
+              <span>Pleci la drum fără griji, cu roți echilibrate perfect.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Strip -->
+  <div class="quote-banner">
+    <div class="container">
+      <h3>„Credem că fiecare șofer din Sibiu merită să se simtă în siguranță pe drum”</h3>
+    </div>
+  </div>
+
+  <!-- Serviciile Noastre -->
+  <section id="servicii" class="bg-gray">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-sub">Serviciile Noastre</span>
+        <h2>Ce Facem Direct la Locația Ta în Sibiu</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=900&q=80" alt="Schimb anvelope la domiciliu în Sibiu">
+          <div class="service-content">
+            <h3>Schimb anvelope la domiciliu sau la locul incidentului</h3>
+            <p>Nu mai pierzi timp în trafic sau la cozi în service – venim noi la tine în Sibiu și îți schimbăm rapid anvelopele cu cricuri pneumatice profesionale.</p>
+            <a href="tel:+40755785910" class="btn btn-red">Contact</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1616788902258-138db56fe7e5?auto=format&fit=crop&w=900&q=80" alt="Echilibrare roți profesională Sibiu">
+          <div class="service-content">
+            <h3>Echilibrare roți profesională</h3>
+            <p>Avem echipamente moderne de echilibrat roți montate în autospecială, pentru o rulare sigură, fără vibrații în volan.</p>
+            <a href="tel:+40755785910" class="btn btn-red">Contact</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="https://images.pexels.com/photos/4116231/pexels-photo-4116231.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Reparații pene și asistență rutieră Sibiu">
+          <div class="service-content">
+            <h3>Asistență rutieră pentru roți & Pană pe loc</h3>
+            <p>Oferim ajutor rapid în Sibiu (09:00 – 20:00) pentru autoturisme, SUV-uri și dube. Generatorul și compresorul din dubă ne permit să lucrăm oriunde.</p>
+            <a href="tel:+40755785910" class="btn btn-red">Contact</a>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80" alt="Intervenții exclusiv în Municipiul Sibiu">
+          <div class="service-content">
+            <h3>Intervenții exclusiv în Municipiul Sibiu</h3>
+            <p>Acoperim rapid toate zonele din Sibiu (Centru, Ștrand, Hipodrom, Terezian, Turnișor, Vasile Aaron, Valea Aurie etc.). Nu ne deplasăm în afara orașului.</p>
+            <a href="tel:+40755785910" class="btn btn-red">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-note">
+        Serviciul nostru mobil de anvelope din Sibiu oferă reparații, schimburi și echilibrări rapide, profesionale, asigurând condus sigur și fără stres între orele 09:00 și 20:00.
+      </div>
+    </div>
+  </section>
+
+  <!-- De ce sa ne alegi -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <span class="section-sub">Avantajele Noastre</span>
+        <h2>De ce să ne alegi</h2>
+        <p>La VULCANIZARE MOBILĂ SIBIU, mergem mai departe de o simplă reparație de anvelope și oferim siguranță, confort și încredere fiecărui șofer.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-box">
+          <h4>Echipă prietenoasă</h4>
+          <p>Profesioniști amabili, punctuali și deschiși.</p>
+        </div>
+        <div class="why-box">
+          <h4>Timp de răspuns rapid</h4>
+          <p>Lucrând doar în Sibiu, ajungem repede la locația ta.</p>
+        </div>
+        <div class="why-box">
+          <h4>Economisești timp prețios</h4>
+          <p>Venim direct la tine acasă, la birou sau în parcare.</p>
+        </div>
+        <div class="why-box">
+          <h4>Satisfacție garantată</h4>
+          <p>Ne asumăm calitatea lucrărilor și strângem corect roțile.</p>
+        </div>
+        <div class="why-box">
+          <h4>Prețuri accesibile</h4>
+          <p>Costuri transparente comunicate la telefon, fără taxe ascunse.</p>
+        </div>
+        <div class="why-box">
+          <h4>Echipamente moderne</h4>
+          <p>Utilaje profesionale și compresor de mare putere în dubă.</p>
+        </div>
+        <div class="why-box">
+          <h4>Program clar: 09:00 – 20:00</h4>
+          <p>Disponibili zilnic în tot municipiul Sibiu.</p>
+        </div>
+        <div class="why-box">
+          <h4>De încredere pentru șoferi</h4>
+          <p>Seriozitate și intervenții curate pentru mașina ta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Trimite Mesaj -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-title">
+        <span class="section-sub">Contact Sibiu</span>
+        <h2>Suntem aici să te ajutăm – Contactează-ne între 09:00 și 20:00</h2>
+        <p>Locație: Str. Daniel Renard. Intervenim exclusiv în Sibiu. Sună direct sau completează formularul pentru WhatsApp.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="c-row">
+            <div class="c-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <small>Telefon</small>
+              <a href="tel:+40755785910">0755 785 910</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <div class="c-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <div>
+              <small>WhatsApp (Trimite Locația)</small>
+              <a href="https://wa.me/40755785910" target="_blank" rel="noopener">+40 755 785 910</a>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <div class="c-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <small>Program de Lucru</small>
+              <strong>Zilnic: 09:00 – 20:00</strong>
+            </div>
+          </div>
+
+          <div class="c-row">
+            <div class="c-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <small>Locație & Zonă de Acoperire</small>
+              <a href="https://www.google.com/maps/search/?api=1&query=Str.+Daniel+Renard,+Sibiu" target="_blank" rel="noopener">Str. Daniel Renard (Doar în Sibiu)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Trimite Mesaj</h3>
+          <p>Completează formularul și cererea se deschide direct pe WhatsApp-ul nostru.</p>
+
+          <form onsubmit="sendWa(event)">
+            <div class="f-group">
+              <label for="nume">Nume</label>
+              <input type="text" id="nume" placeholder="Ex: Cristian" required>
+            </div>
+
+            <div class="f-group">
+              <label for="serviciu">Serviciu dorit</label>
+              <select id="serviciu">
+                <option value="Schimb anvelope la domiciliu (Sibiu)">Schimb anvelope la domiciliu (Sibiu)</option>
+                <option value="Reparație pană pe loc (Sibiu)">Reparație pană pe loc (Sibiu)</option>
+                <option value="Echilibrare roți profesională">Echilibrare roți profesională</option>
+                <option value="Asistență rutieră roți">Asistență rutieră roți</option>
+              </select>
+            </div>
+
+            <div class="f-group">
+              <label for="detalii">Adresa din Sibiu & Detalii</label>
+              <textarea id="detalii" rows="3" placeholder="Ex: Strada / Cartierul din Sibiu, tipul mașinii..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-wa" style="width: 100%;">Trimite Mesaj pe WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Vulcanizare Mobilă Sibiu</h4>
+          <p>Soluția modernă pentru șoferii din Sibiu care au nevoie de ajutor rapid și sigur cu anvelopele. Am transformat o autoutilitară într-un service complet echipat.</p>
+        </div>
+
+        <div>
+          <h4>Meniu</h4>
+          <a href="#">Acasă</a>
+          <a href="#despre">Despre noi</a>
+          <a href="#servicii">Servicii</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div>
+          <h4>Servicii</h4>
+          <a href="#servicii">Schimb anvelope la domiciliu</a>
+          <a href="#servicii">Echilibrare roți profesională</a>
+          <a href="#servicii">Asistență rutieră pentru roți</a>
+          <a href="#servicii">Reparații pene și umflare anvelope</a>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <p style="margin-bottom: 8px;">Locație: Str. Daniel Renard</p>
+          <p style="margin-bottom: 8px;">Zonă: Doar în Municipiul Sibiu</p>
+          <p style="margin-bottom: 8px;">Program: 09:00 – 20:00</p>
+          <a href="tel:+40755785910">Telefon: 0755 785 910</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        VULCANIZARE MOBILĂ SIBIU &bull; Str. Daniel Renard &copy; <span id="year"></span>. Toate drepturile rezervate.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lb" onclick="closeLb()">
+    <button class="lightbox-close" aria-label="Închide">&times;</button>
+    <img id="lbImg" src="" alt="Poză mărită">
+  </div>
+
+  <!-- Bara fixă pe mobil -->
+  <div class="mobile-bar">
+    <a href="tel:+40755785910" class="m-call">Sună: 0755 785 910</a>
+    <a href="https://wa.me/40755785910?text=Salut!%20Sunt%20%C3%AEn%20Sibiu%20%C8%99i%20am%20nevoie%20de%20vulcanizare%20mobil%C4%83." target="_blank" rel="noopener" class="m-wa">WhatsApp</a>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    burgerBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
+    function closeMob() { mobileNav.classList.remove('open'); }
+
+    const lb = document.getElementById('lb');
+    const lbImg = document.getElementById('lbImg');
+    function openLb(el) {
+      lbImg.src = el.querySelector('img').src;
+      lb.classList.add('open');
+    }
+    function closeLb() { lb.classList.remove('open'); }
+
+    function sendWa(e) {
+      e.preventDefault();
+      const nume = document.getElementById('nume').value.trim();
+      const serv = document.getElementById('serviciu').value;
+      const det = document.getElementById('detalii').value.trim();
+      let msg = `Salut! Mă numesc ${nume} (Sibiu).\nDoresc: ${serv}.`;
+      if (det) msg += `\nDetalii: ${det}`;
+      window.open(`https://wa.me/40755785910?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
